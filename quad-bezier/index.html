@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>직선과 접하는 2차 베지에 곡선 계산기</title>
+    <style>
+      fieldset {
+        display: inline-block;
+      }
+      input {
+        width: 32px;
+      }
+    </style>
+  </head>
+  <body>
+    <div style="margin-bottom: 4px">
+      <h1>직선과 접하는 2차 베지에 곡선 계산기</h1>
+      <div>
+        <fieldset>
+          <legend>P<sub>0</sub></legend>
+          <label>
+            x
+            <input
+              type="number"
+              name="p0x"
+              id="p0x"
+              value="0"
+              class="p-input"
+            />
+          </label>
+          <label>
+            y
+            <input
+              type="number"
+              name="p0y"
+              id="p0y"
+              value="0"
+              class="p-input"
+            />
+          </label>
+        </fieldset>
+        <fieldset>
+          <legend>P<sub>1</sub></legend>
+          <label>
+            x
+            <input
+              type="number"
+              name="p1x"
+              id="p1x"
+              value="6"
+              class="p-input"
+            />
+          </label>
+        </fieldset>
+        <fieldset>
+          <legend>P<sub>2</sub></legend>
+          <label>
+            x
+            <input
+              type="number"
+              name="p2x"
+              id="p2x"
+              value="10"
+              class="p-input"
+            />
+          </label>
+          <label>
+            y
+            <input
+              type="number"
+              name="p2y"
+              id="p2y"
+              value="4"
+              class="p-input"
+            />
+          </label>
+        </fieldset>
+        <fieldset>
+          <legend>접해야 하는 직선</legend>
+          <label>y = <input type="number" name="k" id="k" value="12" /></label>
+        </fieldset>
+      </div>
+      <fieldset>
+        <legend>결과</legend>
+        y<sub>P<sub>1</sub></sub>
+        =
+        <b>
+          <output name="p1y" id="p1y" for="p0x p0y p1x p2x p2y k"> 10 </output>
+        </b>
+      </fieldset>
+      <div style="display: inline-block">
+        <button type="button" id="move-left">←</button>
+        <button type="button" id="move-up">↑</button>
+        <button type="button" id="move-down">↓</button>
+        <button type="button" id="move-right">→</button>
+        <button type="button" id="zoom-in">확대</button>
+        <button type="button" id="zoom-out">축소</button>
+      </div>
+    </div>
+
+    <canvas
+      id="canvas"
+      width="560"
+      height="560"
+      style="border: 2px solid black"
+    ></canvas>
+
+    <script src="script.js"></script>
+  </body>
+</html>
